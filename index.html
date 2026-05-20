@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>손목 휴식 미션 앱</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+
+        <header>
+            <h1>🖐️ 손목 휴식 미션 앱</h1>
+            <p class="subtitle">작은 스트레칭이 여러분의 소중한 손목을 지킵니다.</p>
+        </header>
+
+        <div class="counters">
+            <div class="counter-card">
+                <span class="counter-label">💚 오늘 성공한 미션</span>
+                <span class="counter-value" id="today-count">0개</span>
+            </div>
+            <div class="counter-card">
+                <span class="counter-label">🏆 누적 완료 미션</span>
+                <span class="counter-value total" id="total-count">0번</span>
+            </div>
+        </div>
+
+        <main class="mission-card">
+            <div class="mission-display" id="mission-display">
+                <p id="mission-text" class="mission-hint">아래 버튼을 눌러 첫 번째 손목 스트레칭 미션을 확인하세요!</p>
+            </div>
+
+            <div class="button-group">
+                <button id="next-btn" class="btn btn-primary">🔄 새 미션 뽑기</button>
+                <button id="complete-btn" class="btn btn-success" disabled>✅ 미션 완료!</button>
+            </div>
+        </main>
+
+        <footer>
+            <p class="warning-text">⚠️ 이 앱은 생활습관 참고용입니다.</p>
+        </footer>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
